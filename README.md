@@ -1,2 +1,2 @@
-# prefinc
-Penner Easyng Functions - SA:MP
+# pefinc
+Penner Easing Functions - SA:MP
